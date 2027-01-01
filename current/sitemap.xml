@@ -6,7 +6,7 @@
     </url>
     <url>
          <loc>https://zeroshot.sh/docs/current/zeroshot-cli/</loc>
-         <lastmod>2026-12-22</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://zeroshot.sh/docs/current/zeroshot-distribution/</loc>
@@ -30,7 +30,7 @@
     </url>
     <url>
          <loc>https://zeroshot.sh/docs/current/concepts/targets/</loc>
-         <lastmod>2026-12-21</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://zeroshot.sh/docs/current/getting-started/first-run/</loc>
@@ -42,7 +42,7 @@
     </url>
     <url>
          <loc>https://zeroshot.sh/docs/current/guides/</loc>
-         <lastmod>2026-12-16</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://zeroshot.sh/docs/current/guides/acp/</loc>
@@ -74,7 +74,7 @@
     </url>
     <url>
          <loc>https://zeroshot.sh/docs/current/guides/observe-and-control/</loc>
-         <lastmod>2026-12-20</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://zeroshot.sh/docs/current/guides/planning/</loc>
@@ -91,6 +91,10 @@
     <url>
          <loc>https://zeroshot.sh/docs/current/guides/python-sdk/</loc>
          <lastmod>2026-12-22</lastmod>
+    </url>
+    <url>
+         <loc>https://zeroshot.sh/docs/current/guides/registered-runners/</loc>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://zeroshot.sh/docs/current/guides/request-inbox/</loc>
@@ -137,8 +141,12 @@
          <lastmod>2026-12-22</lastmod>
     </url>
     <url>
+         <loc>https://zeroshot.sh/docs/current/reference/environments/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
          <loc>https://zeroshot.sh/docs/current/reference/execution/</loc>
-         <lastmod>2026-12-12</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://zeroshot.sh/docs/current/reference/installation/</loc>
@@ -147,6 +155,18 @@
     <url>
          <loc>https://zeroshot.sh/docs/current/reference/python/</loc>
          <lastmod>2026-11-10</lastmod>
+    </url>
+    <url>
+         <loc>https://zeroshot.sh/docs/current/reference/registered-target-protocol/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://zeroshot.sh/docs/current/reference/runner-extensions/</loc>
+         <lastmod>2026-12-31</lastmod>
+    </url>
+    <url>
+         <loc>https://zeroshot.sh/docs/current/reference/runner-operations/</loc>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://zeroshot.sh/docs/current/reference/runtime-plan/</loc>
@@ -158,7 +178,7 @@
     </url>
     <url>
          <loc>https://zeroshot.sh/docs/current/reference/target-runtime/</loc>
-         <lastmod>2026-12-22</lastmod>
+         <lastmod>2026-12-31</lastmod>
     </url>
     <url>
          <loc>https://zeroshot.sh/docs/current/reference/cluster/admission/</loc>
@@ -166,7 +186,7 @@
     </url>
     <url>
          <loc>https://zeroshot.sh/docs/current/reference/cluster/api/</loc>
-         <lastmod>2026-12-22</lastmod>
+         <lastmod>2026-12-30</lastmod>
     </url>
     <url>
          <loc>https://zeroshot.sh/docs/current/reference/cluster/data-plane/</loc>
